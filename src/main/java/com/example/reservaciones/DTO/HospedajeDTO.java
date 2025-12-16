@@ -32,7 +32,6 @@ public class HospedajeDTO {
     @Size(max=200)
     private String direccion;
 
-    @Size(max = 500)
     private String imagen;
 
     @PositiveOrZero

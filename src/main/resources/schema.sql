@@ -22,7 +22,7 @@ create table hospedaje (
   descripcion varchar(500),
   capacidad_maxima int,
   direccion varchar(200),               -- <- 200 para matchear la entidad
-  imagen varchar(500),
+  imagen CLOB,
   admite_mascotas boolean,              -- <- boolean como en la entidad
   precio_por_noche decimal(11,2),
   fecha_creacion timestamp default current_timestamp,
